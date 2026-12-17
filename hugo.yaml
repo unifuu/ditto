@@ -1,0 +1,112 @@
+baseURL: https://unifuu.dev/
+timeZone: Asia/Tokyo
+title: Ditto
+theme: ["PaperMod"]
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+enableEmoji: true
+mainsections: ["posts", "papermod"]
+
+minify:
+  disableXML: true
+  # minifyOutput: true
+
+params:
+  env: production
+  DateFormat: "January 2, 2006"
+  defaultTheme: auto # Options: auto / dark / light
+  themeColor: beige # Options: default / beige / pink / lavender
+  id: 250
+  buttonStyle: outlined # Options: text / contained / outlined
+  disableTextSelection: false # Disable text selection on homepage, menu, and footer
+  buttonColor:
+  disableThemeToggle: true
+  ShowShareButtons: false
+  ShowReadingTime: false
+  disableSpecial1stPost: true
+  ShowPostNavLinks: false
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  ShowAllPagesInArchive: true
+  ShowPageNums: true
+  ShowToc: true
+  games:
+    cardsClickable: false
+
+  socialIcons:
+    - name: github
+      url: https://github.com/unifuu
+    - name: x
+      url: https://x.com/unifuu_dev
+
+  footer:
+    hideCopyright: true
+
+  assets:
+    # disableHLJS: true # to disable highlight.js
+    # disableFingerprinting: true
+    favicon: "favicon.ico"
+    favicon16x16: "favicon.ico"
+    favicon32x32: "favicon.ico"
+    apple_touch_icon: "favicon.ico"
+    safari_pinned_tab: "favicon.ico"
+
+  label:
+    text: "Ditto"
+    # icon: /apple-touch-icon.png
+    # iconHeight: 35
+
+  cover:
+    draft: true # hide everywhere but not in structured data
+    hiddenInList: true # hide on list pages and home
+    hiddenInSingle: true # hide on single page
+
+  # for search
+  # https://fusejs.io/api/options.html
+  enableSearch: true
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 200
+    threshold: 0.3
+    minMatchCharLength: 2
+    limit: 8
+    keys: ["title", "summary", "tags", "content"]
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+      hardWraps: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+  section:
+    - HTML
+    - RSS
+  page:
+    - HTML
+
+languageCode: en-us
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 20
