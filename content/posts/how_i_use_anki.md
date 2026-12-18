@@ -18,7 +18,6 @@ date: 2026-12-17
 
 - 🇺🇸 English
 - 🇯🇵 Japanese
-- 🇰🇷 Korean
 - 💻 Devs
 - 💬 Prompts
 
@@ -47,7 +46,7 @@ Heavy snow and high winds hindered their journey.
 
 #### New Method
 
-<img src="/images/how_i_use_anki/2026-12-17T07-43-25-306Z.png" width="350" alt="">
+<img src="/images/how_i_use_anki/2026-12-18T04-49-21-335Z.png" width="350" alt=""><img src="/images/how_i_use_anki/2026-12-17T07-43-25-306Z.png" width="350" alt="">
 
 新的方法是一開始可能根本不知道要填什麼
 首先經過自己的思考 去想一下最近學了什麼詞
@@ -68,19 +67,6 @@ Heavy snow and high winds hindered their journey.
 
 這個沒有具體深究 反正就是完全按照感覺來
 Btw 同理 日文的單詞就是 **日日** 模式
-
-#### Korean as an Exception
-
-因為韓語的程度還是很低 所以必須借助其他語言來學習
-但是仍然儘量避免混合太多語言 減少語言切換所帶來的負擔
-所以選擇了語言切換消耗最少的母語作為輔助
-
-英文詞源的單詞 `파일`:
-<img src="/images/how_i_use_anki/2026-12-17T07-52-17-940Z.png" width="350" alt="">
-
-漢字詞源的單詞 `중요한`:
-
-<img src="/images/how_i_use_anki/2026-12-17T07-52-58-575Z.png" width="350" alt="">
 
 ## Beyond Vocabulary
 
@@ -106,6 +92,9 @@ Btw 同理 日文的單詞就是 **日日** 模式
 - **When:** 什麼時候應該使用 適用於什麼場景
 - **Where:** 可以在哪些系統或架構中使用
 - **How:** 怎麼使用
+
+<img src="/images/how_i_use_anki/2026-12-18T04-57-45-730Z.png" width="350" alt="">
+<img src="/images/how_i_use_anki/2026-12-18T04-59-29-801Z.png" width="350" alt="">
 
 Cards 的正面有點類似面試題 但是在想辦法減輕一些嚴肅感
 變成一些小 quiz 的形式 甚至配合一些 tips 來幫助思考
@@ -140,6 +129,9 @@ Cards 主要由以下三個部分組成:
 - **Attempt:** 保留自己的原文 包括 `plz` 和 `gimme` 這些個人用語習慣
 - **Tips:** 提示哪裡存在錯誤 但是絕對不直接給出答案
 
+<img src="/images/how_i_use_anki/2026-12-18T04-56-20-556Z.png" width="350" alt="">
+<img src="/images/how_i_use_anki/2026-12-18T04-56-45-521Z.png" width="350" alt="">
+
 重點不是閱讀 AI 訂正後的句子 而是讓自己重新思考 並且親自訂正自己的錯誤
 
 ## Workflow with AI
@@ -163,3 +155,4 @@ Cards 主要由以下三個部分組成:
 這些 skills 都放在公開的 `agent-skills` repository
 如果想修改製作 cards 的規則 只需要修改相應的 skill 文件  
 下次使用這些 skills 時 無論是哪個 agent 都可以按照新的規則來製作 cards
+
