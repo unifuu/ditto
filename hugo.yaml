@@ -50,11 +50,13 @@ params:
   assets:
     # disableHLJS: true # to disable highlight.js
     # disableFingerprinting: true
-    favicon: "favicon.ico"
-    favicon16x16: "favicon.ico"
-    favicon32x32: "favicon.ico"
-    apple_touch_icon: "favicon.ico"
-    safari_pinned_tab: "favicon.ico"
+    # Production (hugo build): shiny Ditto. Development (hugo server): normal Ditto.
+    favicon: "favicon-shiny.ico"
+    favicon16x16: "favicon-shiny.ico"
+    favicon32x32: "favicon-shiny.ico"
+    apple_touch_icon: "favicon-shiny.ico"
+    safari_pinned_tab: "favicon-shiny.ico"
+    faviconDevelopment: "favicon-normal.ico"
 
   label:
     text: "Ditto"
@@ -110,3 +112,7 @@ menu:
       name: Search
       url: /search/
       weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
